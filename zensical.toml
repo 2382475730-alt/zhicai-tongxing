@@ -1,6 +1,7 @@
 [project]
 site_name = "知财同行"
 site_description = "知财同行"
+site_url = "https://2382475730-alt.github.io/zhicai-tongxing/"
 repo_name = "2382475730-alt/zhicai-tongxing"
 repo_url = "https://github.com/2382475730-alt/zhicai-tongxing"
 edit_uri = "edit/main/docs/"
