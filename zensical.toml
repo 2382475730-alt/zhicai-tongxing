@@ -1,0 +1,64 @@
+[project]
+site_name = "知财同行"
+site_description = "知财同行"
+repo_name = "2382475730-alt/zhicai-tongxing"
+repo_url = "https://github.com/2382475730-alt/zhicai-tongxing"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "dist"
+nav = [{ "前言" = "index.md" }]
+
+extra_css = [
+  "assets/fonts/inter.css",
+  "assets/fonts/noto-sans-sc.css",
+  "assets/fonts/typography.css",
+]
+
+[project.theme]
+font = false
+variant = "modern"
+language = "zh"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.tracking",
+  "search.highlight",
+  "search.share",
+  "search.suggest",
+  "toc.follow",
+]
+
+[project.theme.icon]
+logo = "material/book-open-variant"
+edit = "fontawesome/regular/pen-to-square"
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "white"
+accent = "teal"
+toggle.icon = "material/theme-light-dark"
+toggle.name = "深色模式"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "black"
+accent = "teal"
+toggle.icon = "material/theme-light-dark"
+toggle.name = "浅色模式"
+
+[project.extra]
+generator = false
+polyfills = ["assets/javascripts/iframe-worker-shim.js"]
+
+[project.plugins.offline]
+
+[project.markdown_extensions.toc]
+permalink = true
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true

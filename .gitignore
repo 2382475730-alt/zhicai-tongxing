@@ -1,0 +1,5 @@
+.venv/
+.zensical/
+.cache/
+/dist/
+/design-qa.md

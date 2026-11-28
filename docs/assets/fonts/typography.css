@@ -1,0 +1,32 @@
+body[data-md-color-scheme] {
+  --md-text-font-family: "Inter Variable", "Noto Sans SC Variable", sans-serif;
+}
+
+body[data-md-color-scheme="default"] {
+  --md-default-fg-color: #1d1d20;
+  --md-accent-fg-color: #349890;
+  --md-typeset-a-color: #349890;
+}
+
+body[data-md-color-scheme="slate"] {
+  --md-default-fg-color: #dcdcdc;
+  --md-default-bg-color: #171717;
+  --md-accent-fg-color: #52bbb1;
+  --md-typeset-a-color: #52bbb1;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 400;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-grid {
+    max-width: 62.8rem;
+  }
+
+  .md-sidebar {
+    width: 13rem;
+  }
+}
