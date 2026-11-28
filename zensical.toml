@@ -16,6 +16,7 @@ extra_css = [
 ]
 
 [project.theme]
+custom_dir = "overrides"
 font = false
 variant = "modern"
 language = "zh"
@@ -55,6 +56,10 @@ toggle.name = "浅色模式"
 [project.extra]
 generator = false
 polyfills = ["assets/javascripts/iframe-worker-shim.js"]
+
+[project.extra.giscus]
+repo_id = "R_kgDOV-8APg"
+category_id = "DIC_kwDOV-8APs4DMJ4O"
 
 [project.plugins.offline]
 

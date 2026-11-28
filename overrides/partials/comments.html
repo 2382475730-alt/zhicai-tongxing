@@ -1,0 +1,50 @@
+{% if page.meta.comments %}
+<section aria-labelledby="__comments">
+  <h2 id="__comments">评论</h2>
+  <div class="giscus"></div>
+  <script>
+    (() => {
+      if (!["http:", "https:"].includes(location.protocol)) return;
+
+      const origin = "https://giscus.app";
+      const container = document.querySelector(".giscus");
+      const theme = () => document.body.dataset.mdColorScheme === "slate"
+        ? "dark"
+        : "light";
+      const client = document.createElement("script");
+
+      Object.assign(client.dataset, {
+        repo: {{ config.repo_name | tojson }},
+        repoId: {{ config.extra.giscus.repo_id | tojson }},
+        category: "Announcements",
+        categoryId: {{ config.extra.giscus.category_id | tojson }},
+        mapping: "specific",
+        term: {{ page.meta.comments | tojson }},
+        strict: "1",
+        reactionsEnabled: "1",
+        inputPosition: "top",
+        theme: theme(),
+        lang: "zh-CN",
+        loading: "lazy",
+      });
+      client.src = origin + "/client.js";
+      client.crossOrigin = "anonymous";
+      client.async = true;
+
+      function syncTheme() {
+        const color = theme();
+        client.dataset.theme = color;
+        container.querySelector(".giscus-frame")?.contentWindow?.postMessage(
+          { giscus: { setConfig: { theme: color } } },
+          origin,
+        );
+      }
+
+      const observer = new MutationObserver(syncTheme);
+      observer.observe(document.body, { attributeFilter: ["data-md-color-scheme"] });
+      container.addEventListener("load", syncTheme, true);
+      container.after(client);
+    })();
+  </script>
+</section>
+{% endif %}
