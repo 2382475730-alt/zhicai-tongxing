@@ -7,7 +7,12 @@ repo_url = "https://github.com/2382475730-alt/zhicai-tongxing"
 edit_uri = "edit/main/docs/"
 docs_dir = "docs"
 site_dir = "dist"
-nav = [{ "前言" = "index.md" }]
+nav = [
+  { "首页" = "index.md" },
+  { "理财产品介绍" = "products/index.md" },
+  { "公司估值案例" = "valuation/index.md" },
+  { "金融机构与方法" = ["institutions/index.md", { "投资银行" = "institutions/banking.md" }, { "量化投资机构" = "institutions/quant.md" }] },
+]
 
 extra_css = [
   "assets/fonts/inter.css",
