@@ -7,9 +7,9 @@ comments: 前言
 
 ## 课程目录
 
-- [理财产品介绍](products/index.md) · 从日常支付开始，认识债券、股票和基金，再了解衍生品与跨境投资。
-- [公司估值案例](valuation/index.md) · 翻开苹果财报，动手估算一股股票的价值。
-- [金融机构与方法](institutions/index.md) · 跟随一笔模拟收购和一次选股研究，了解投行与量化团队的工作。
+- [理财产品介绍](products/index.md)
+- [公司估值案例](valuation/index.md)
+- [金融机构与方法](institutions/index.md)
 
 ## 前言
 
