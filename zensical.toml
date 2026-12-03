@@ -13,6 +13,7 @@ extra_css = [
   "assets/fonts/inter.css",
   "assets/fonts/noto-sans-sc.css",
   "assets/fonts/typography.css",
+  "assets/stylesheets/preface.css",
 ]
 
 [project.theme]
