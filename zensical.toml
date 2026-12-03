@@ -63,6 +63,8 @@ category_id = "DIC_kwDOV-8APs4DMJ4O"
 
 [project.plugins.offline]
 
+[project.markdown_extensions.attr_list]
+
 [project.markdown_extensions.toc]
 permalink = true
 
