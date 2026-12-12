@@ -1,0 +1,217 @@
+/* Reading pages share the theme's layout, fonts and light/dark toggle. */
+body[data-md-color-scheme="default"] {
+  --book-ink: #103c3a;
+  --book-muted: #5f6c6b;
+  --book-rule: #dce6e4;
+  --book-tint: #f1f7f5;
+  --md-typeset-a-color: #116f68;
+  --md-accent-fg-color: #08756e;
+}
+body[data-md-color-scheme="slate"] {
+  --book-ink: #d9efeb;
+  --book-muted: #a2b4b2;
+  --book-rule: #343f3e;
+  --book-tint: #1d2928;
+  --md-typeset-a-color: #72cfc4;
+}
+
+.md-content__inner.md-typeset {
+  line-height: 1.92;
+  overflow-wrap: anywhere;
+}
+.md-content__inner.md-typeset h1 {
+  margin-bottom: .75em;
+  color: var(--book-ink);
+  font-size: clamp(1.7em, 3vw, 2em);
+  font-weight: 580;
+  line-height: 1.4;
+}
+.md-content__inner.md-typeset h2 {
+  margin: 1.7em 0 .55em;
+  font-size: 1.34em;
+  font-weight: 560;
+  line-height: 1.55;
+}
+.md-content__inner.md-typeset h3 {
+  font-size: 1.12em;
+  font-weight: 560;
+}
+.md-typeset .chapter-line,
+.md-typeset .author-note::before {
+  font-size: .84em;
+  font-weight: 550;
+  letter-spacing: .065em;
+  color: var(--book-muted);
+}
+.md-typeset .chapter-line {
+  margin: 0 0 .65em;
+}
+.md-typeset .chapter-line span {
+  padding-inline: .65em .85em;
+}
+.md-typeset :is(.chapter-line,.book-contents,.book-links) a:not(:hover) {
+  text-decoration: none;
+}
+.md-content__inner.md-typeset a:not(.first-chapter,.md-content__button,.headerlink) {
+  color: var(--md-typeset-a-color);
+  text-underline-offset: .18em;
+}
+.md-typeset .author-note p {
+  white-space: pre-line;
+}
+
+/* Front matter and table of contents */
+.md-content__inner.md-typeset .book-title {
+  margin: 0 0 .12em;
+  font-size: clamp(2.4em, 5vw, 3.2em);
+  font-weight: 640;
+  letter-spacing: .09em;
+}
+.md-typeset .book-subtitle {
+  margin: .15em 0 1em;
+  color: var(--book-muted);
+  letter-spacing: .08em;
+}
+.md-typeset .book-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6em 1.65em;
+  margin: 1.5em 0 0;
+  padding-bottom: 1.85em;
+  border-bottom: 1px solid var(--book-rule);
+  font-size: .92em;
+  font-weight: 520;
+}
+.md-typeset .book-links .first-chapter {
+  padding: .38em 1em;
+  background-color: var(--md-typeset-a-color);
+  border-radius: .3em;
+  color: var(--md-default-bg-color);
+}
+.md-typeset .book-links .first-chapter::after {
+  content: " →";
+}
+.md-typeset .book-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.md-content__inner.md-typeset blockquote {
+  padding-inline-start: 1.1em;
+  border-left: .16rem solid var(--md-typeset-a-color);
+  color: var(--book-muted);
+}
+
+.md-typeset .book-contents {
+  counter-reset: chapter;
+}
+.md-typeset .book-contents ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.md-typeset .book-contents ul li {
+  counter-increment: chapter;
+  margin: 0;
+  border-bottom: 1px solid var(--book-rule);
+}
+.md-typeset .book-contents li a {
+  display: flex;
+  align-items: baseline;
+  padding: .5em .25em;
+  gap: 1em;
+}
+.md-typeset .book-contents li a::before {
+  content: counter(chapter, decimal-leading-zero);
+  color: var(--book-muted);
+  font-size: .84em;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .08em;
+}
+.md-typeset .book-contents li a:is(:hover,:focus-visible) {
+  background: var(--book-tint);
+}
+
+/* Sources, reflections and practice questions */
+.md-typeset :is(.sources,.data-note) {
+  margin: 2em 0;
+  padding-top: 1.05em;
+  border-top: 1px solid var(--book-rule);
+  font-size: .85em;
+  line-height: 1.85;
+  color: var(--book-muted);
+}
+.md-typeset .author-note {
+  scroll-margin-top: 4.6rem;
+  margin: 3em 0 1.5em;
+}
+.md-typeset .author-note:empty {
+  display: none;
+}
+.md-typeset .author-note::before {
+  content: attr(aria-label);
+  display: block;
+  color: var(--md-typeset-a-color);
+}
+.md-typeset .author-note::after {
+  content: "";
+  display: block;
+  width: 2.5em;
+  height: .12rem;
+  background: var(--book-rule);
+  margin: 1.75em 0;
+}
+.md-typeset .author-note h2:first-child {
+  margin-top: .4em;
+  font-size: 1.55em;
+  color: var(--book-ink);
+}
+.md-content__inner.md-typeset details.exercise {
+  background: var(--book-tint);
+  box-shadow: none;
+  font-size: .95em;
+  margin: .8em 0;
+  padding: .75em 1em;
+  border: 1px solid var(--book-rule);
+  border-radius: .32em;
+}
+.md-content__inner .exercise summary::before {
+  display: none;
+}
+.md-content__inner.md-typeset .exercise summary {
+  margin: 0;
+  padding: .15em 2em .15em 0;
+  cursor: pointer;
+  color: var(--md-typeset-a-color);
+  font-weight: 530;
+}
+.md-typeset .exercise p {
+  margin: .85em 0 .25em;
+}
+.md-typeset table:not([class]) {
+  font-size: .9em;
+  line-height: 1.7;
+  border-color: var(--book-rule);
+}
+.md-typeset table:not([class]) th {
+  background: var(--book-tint);
+  color: var(--book-ink);
+}
+.md-typeset table:not([class]) :is(th,td):first-child {
+  width: 38%;
+}
+
+@media (max-width: 36em) {
+  .md-typeset .book-links { gap: .5em 1.35em; }
+  .md-typeset .book-links .first-chapter { padding-inline: .75em; }
+  .md-typeset table:not([class]) :is(th,td) {
+    padding: .6em;
+    min-width: 0;
+  }
+  .md-typeset .chapter-line { font-size: .8em; }
+}
+@media print {
+  .md-typeset .book-links,
+  .md-typeset .headerlink { display: none; }
+  .md-typeset .exercise { break-inside: avoid; }
+}

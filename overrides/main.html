@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page.meta.chapter %}
+    {% set part = page.ancestors | first %}
+    <p class="chapter-line">
+      <a href="{{ 'products/index.html' | url }}#part-{{ page.meta.part }}">{{ part.title }}</a>
+      <span aria-hidden="true"> / </span>第 {{ page.meta.chapter }} 章
+    </p>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

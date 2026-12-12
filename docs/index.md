@@ -1,15 +1,16 @@
 ---
 icon: material/book-open-outline
 comments: 前言
+title: 前言
 ---
 
-# 知财同行
+# 知财同行 { .book-title }
 
-## 课程目录
+从第一笔奖学金到第一次投资
+{ .book-subtitle }
 
-- [理财产品介绍](products/index.md)
-- [公司估值案例](valuation/index.md)
-- [金融机构与方法](institutions/index.md)
+[开始阅读](products/everyday.md){ .first-chapter } [全书目录](products/index.md) [作者手记](products/everyday-1.md#note)
+{ .book-links }
 
 ## 前言
 
@@ -33,3 +34,6 @@ A股市场有2亿多股票投资者、8亿多基金持有人。这个数字乍�
 我深深赞同李大霄先生“做好人，买好股，得好报”的价值投资理念，唯有从高尚的目标出发，才能在波动当中坚守本心，在错误之后反思与成长，在时间的长河中获得真正的价值，到达自己初心所向往的地方。
 
 希望本书能够为您带来价值，愿你的注意力在此获得超额的收益！
+
+**数据注**　前言提到的两组投资者有重叠。以 2024 年末为例，[中国结算](https://www.chinaclear.cn/zdjs/tjnb/202506/542ecc4ea6e14595ac34be6843c7ebb5/files/2024%E5%B9%B4%E7%BB%9F%E8%AE%A1%E5%B9%B4%E6%8A%A5.pdf#page=8)统计的已开立 A 股账户的自然人投资者约 2.36 亿，开户后未必持有股票。[中国证券投资基金业协会](https://www.amac.org.cn/sjtj/tjbg/nb/202602/P020260209414253017331.pdf#page=30)统计的场外公募基金个人投资者为 8.22 亿，其中包括货币基金投资者。
+{ .data-note }
